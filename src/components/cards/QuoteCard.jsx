@@ -8,12 +8,11 @@ const QUOTE = {
 export default function QuoteCard() {
   return (
     <motion.div
-      className="card"
+      className="card col-span-3"
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
       style={{
-        gridColumn: 'span 3',
         minHeight: 120,
         display: 'flex',
         flexDirection: 'column',

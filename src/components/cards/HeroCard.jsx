@@ -33,12 +33,11 @@ export default function HeroCard() {
 
   return (
     <motion.div
-      className="card hero-card"
+      className="card hero-card col-span-2"
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       style={{
-        gridColumn: 'span 2',
         minHeight: '200px',
         background: 'linear-gradient(135deg, rgba(124,58,237,0.12) 0%, rgba(6,182,212,0.06) 100%)',
         display: 'flex',
