@@ -1,4 +1,8 @@
-# ✦ Rakesh Kumar — Creative Portfolio ✦
+<img width="1919" height="879" alt="image" src="https://github.com/user-attachments/assets/fb6620bc-6c5a-44f6-826f-44e1b623d5c8" />
+<img width="1919" height="871" alt="image" src="https://github.com/user-attachments/assets/2e5a67d0-33c0-493a-b834-1b83f39342e5" />
+
+
+#  Rakesh Kumar — Creative Portfolio 
 
 > _A visually premium, modern, and interactive portfolio experience built with React and Vite._
 
