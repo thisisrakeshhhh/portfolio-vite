@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 
 const STATS = [
-  { label: 'Repos', value: '20', color: '#7c3aed' },
-  { label: 'Commits', value: '50+', color: '#06b6d4' },
+  { label: 'Repos', value: '25+', color: '#7c3aed' },
+  { label: 'Commits', value: '100+', color: '#06b6d4' },
 ];
 
 export default function GitHubCard() {
@@ -60,7 +60,7 @@ export default function GitHubCard() {
 
       <div>
         <div style={{ fontSize: 11, color: 'var(--text-muted)', marginBottom: 8, fontFamily: 'var(--font-mono)' }}>
-          105 contributions in 2024 - 2026
+          150+ contributions in 2024 - 2026
         </div>
         <div style={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
           {Array.from({ length: 91 }).map((_, i) => {

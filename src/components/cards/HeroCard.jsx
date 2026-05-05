@@ -106,14 +106,43 @@ export default function HeroCard() {
           }} />
         </div>
 
-        <div style={{ marginTop: 20 }}>
+        <div style={{ marginTop: 22, display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
+          <a
+            href="mailto:youknowmeasrakesh@gmail.com"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              padding: '8px 12px',
+              borderRadius: 8,
+              background: 'rgba(255, 255, 255, 0.03)',
+              border: '1px solid rgba(255, 255, 255, 0.08)',
+              fontSize: 13,
+              color: 'var(--text-primary)',
+              fontFamily: 'var(--font-mono)',
+              textDecoration: 'none',
+              transition: 'all 0.2s ease',
+            }}
+            onMouseEnter={e => {
+              e.currentTarget.style.background = 'rgba(255, 255, 255, 0.06)';
+              e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)';
+              e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.08)';
+            }}
+          >
+            <span style={{ color: 'var(--accent-emerald)' }}>@</span>
+            youknowmeasrakesh@gmail.com
+          </a>
+
           <a
             href="/cv/Rakesh_Kumar_CV_Single_Page.pdf"
             download
             style={{
               display: 'inline-flex',
               alignItems: 'center',
-              gap: 8,
+              gap: 6,
               fontSize: 13,
               color: 'var(--text-secondary)',
               fontFamily: 'var(--font-mono)',

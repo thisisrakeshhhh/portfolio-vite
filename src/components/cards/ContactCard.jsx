@@ -39,7 +39,7 @@ export default function ContactCard() {
       </div>
 
       <motion.a
-        href="https://wa.me/91XXXXXXXXXX" 
+        href="https://wa.me/8567890273"
         target="_blank"
         rel="noopener noreferrer"
         whileHover={{ scale: 1.05 }}
